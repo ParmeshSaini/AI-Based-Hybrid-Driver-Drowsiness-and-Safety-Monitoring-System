@@ -1,0 +1,2 @@
+# -AI---BASED-HYBRID-DRIVER-DROWSINESS-AND-SAFETY-MONITORING-SYSTEM-
+This project uses AI and IoT to improve driver safety by detecting drowsiness, distraction, abnormal heart rate, and alcohol presence in real time. It uses a camera, ESP32, and sensors to monitor the driver, triggers buzzer/LED alerts, displays status on a HUD and OLED, and sends WhatsApp emergency notifications to prevent accidents. 
