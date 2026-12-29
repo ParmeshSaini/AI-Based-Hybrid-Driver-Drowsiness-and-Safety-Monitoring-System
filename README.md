@@ -2,6 +2,17 @@
 
 A real-time hybrid AI + IoT driver safety system that monitors drowsiness, head distraction, face absence, abnormal heart rate, and alcohol presence. It pairs a Python computer-vision HUD dashboard (OpenCV + MediaPipe Face Mesh) with an ESP32 sensor unit and Twilio WhatsApp emergency alerts.
 
+## Problem Statement
+
+Driver drowsiness slows reaction time and reduces concentration, contributing heavily to road accidents because drivers are often unaware of their fatigue while driving. Traditional safety measures cannot reliably detect fatigue in real time, creating a need for an automated, continuous monitoring and alert system.
+
+## Objectives
+
+- Detect driver drowsiness and distraction in real time using a webcam.
+- Monitor eye blinking and eye closure via Eye Aspect Ratio (EAR).
+- Track facial landmarks frame by frame using OpenCV and MediaPipe Face Mesh.
+- Trigger immediate local and remote warning alerts when unsafe driver states are detected.
+
 ## Features
 
 - **Real-Time Drowsiness Detection:** Computes Eye Aspect Ratio (EAR) from MediaPipe Face Mesh eye landmarks (`EAR_THRESHOLD = 0.25`, `DROWSY_FRAMES = 15`).
@@ -18,7 +29,8 @@ A real-time hybrid AI + IoT driver safety system that monitors drowsiness, head 
 ├── requirements.txt     # Python dependencies
 ├── .env.example         # Example environment variables for Twilio and serial port
 ├── docs/
-│   └── IDP_Report.pdf   # Full mini-project report
+│   ├── IDP_Report.pdf      # Full project report
+│   └── Presentation.pdf    # Project presentation slides
 └── README.md
 ```
 
@@ -78,9 +90,26 @@ A real-time hybrid AI + IoT driver safety system that monitors drowsiness, head 
 | No face detected | — | Marks driver as `NO FACE` |
 | `ALERT_COOLDOWN` | `10` s | Minimum interval between WhatsApp alerts |
 
+## Advantages
+
+- **Improves Road Safety:** Early detection and alerts help prevent fatigue-related accidents.
+- **Real-Time Monitoring:** Continuously tracks driver eye state and head orientation via OpenCV.
+- **Non-Intrusive:** Vision monitoring requires no wearable sensors on the driver.
+- **Low Cost & Portable:** Built on a standard webcam, laptop, and off-the-shelf microcontroller/sensors.
+- **Fast Detection:** Rapidly flags prolonged eye closure, head distraction, and driver absence.
+
+## Future Scope
+
+- **Vehicle Integration:** Direct integration with modern vehicle systems and CAN bus.
+- **Night Vision Detection:** Infrared cameras for reliable low-light and nighttime monitoring.
+- **Enhanced ML Detection:** Yawning detection and ML-based driver state classification (e.g., SVM, Random Forest, or CNN).
+- **Mobile Application:** Dedicated companion app for trip history and live monitoring.
+- **Smart Vehicle Control:** Automated speed reduction or safe stop on severe drowsiness.
+
 ## Documentation
 
-See [docs/IDP_Report.pdf](docs/IDP_Report.pdf) for the complete project report, system design, testing results, and hardware prototype photos.
+- [docs/IDP_Report.pdf](docs/IDP_Report.pdf) — Complete project report, system design, testing results, and hardware prototype photos.
+- [docs/Presentation.pdf](docs/Presentation.pdf) — Project overview presentation slides.
 
 ## Author
 
