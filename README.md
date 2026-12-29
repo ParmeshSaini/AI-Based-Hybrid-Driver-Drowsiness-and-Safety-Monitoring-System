@@ -82,13 +82,6 @@ A real-time hybrid AI + IoT driver safety system that monitors drowsiness, head 
 
 See [docs/IDP_Report.pdf](docs/IDP_Report.pdf) for the complete project report, system design, testing results, and hardware prototype photos.
 
-## Team
+## Author
 
-Mini Project under Interdisciplinary Project-Based Learning, Department of Basic Sciences, **CMR Institute of Technology (CMRIT), Bangalore** (Affiliated to VTU):
-
-- **Parmesh Saini** (1CR25CD039)
-- **Pavithra R** (1CR25CD040)
-- **Tejaswini TM** (1CR25EC227)
-- **Tharun Kumar EK** (1CR25EC228)
-
-**Guide:** Asst. Prof. Keka Mukhopadhyaya, Dept. of ECE, CMRIT
+**Parmesh Saini** — CMR Institute of Technology (CMRIT), Bangalore
